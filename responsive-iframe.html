@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Responsive Booking Embed</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    .embed-wrapper { position:relative; width:100%; padding-top:80%; /* adjust ratio */ }
+    .embed-wrapper iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Booking Calendar</h2>
+    <div class="embed-wrapper" aria-label="Booking calendar embed">
+      <iframe
+        src="https://your-booking-provider.com/embed/your-scheduling-page"
+        title="Booking calendar"
+        loading="lazy"
+        allow="camera; microphone; geolocation; autoplay; fullscreen"></iframe>
+    </div>
+  </div>
+</body>
+</html>

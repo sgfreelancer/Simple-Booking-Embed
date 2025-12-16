@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Google Calendar Embed (Read-only)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+    iframe { width: 100%; height: 700px; border: 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Public Google Calendar</h2>
+    <!-- Make the calendar public and replace the src with your calendar's embed URL -->
+    <iframe
+      src="https://calendar.google.com/calendar/embed?src=your_calendar_id%40group.calendar.google.com&ctz=UTC"
+      title="Google Calendar"
+      scrolling="no"
+      loading="lazy"></iframe>
+    <p>Note: Google Calendar embed is read-only. Use Google Calendar API to create events programmatically.</p>
+  </div>
+</body>
+</html>

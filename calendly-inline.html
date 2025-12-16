@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Calendly Inline Embed</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <!-- Calendly CSS (official) -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet"/>
+  <style>
+    .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+    .calendly-inline-widget { min-width: 320px; height: 700px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Book time (Calendly)</h2>
+    <!-- Replace data-url with your Calendly page -->
+    <div class="calendly-inline-widget" data-url="https://calendly.com/YOUR_USERNAME/30min"></div>
+
+    <!-- Optional: a button that opens Calendly in a popup -->
+    <p>
+      <a href="#" id="openPopup">Open Calendly popup</a>
+    </p>
+  </div>
+
+  <!-- Calendly script (official) -->
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+  <script>
+    // Example: open popup widget (requires widget.js)
+    document.getElementById('openPopup').addEventListener('click', function (e) {
+      e.preventDefault();
+      if (window.Calendly) {
+        Calendly.initPopupWidget({ url: 'https://calendly.com/YOUR_USERNAME/30min' });
+      } else {
+        alert('Calendly script not loaded yet.');
+      }
+    });
+  </script>
+</body>
+</html>
